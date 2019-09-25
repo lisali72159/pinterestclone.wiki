@@ -11,7 +11,7 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
-* `has_many :boards`
+* `has_many :authored_boards`
 * `has_many :pins`
 * `has_many :followers`
 
