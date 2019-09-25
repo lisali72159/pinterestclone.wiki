@@ -1,4 +1,5 @@
-``{
+```
+{
   entities: {
     users: {
       1: {
@@ -76,4 +77,4 @@
     login: ["Invalid username or password."],
     pinForm: ["Pin must be an image."]
   }
-}``
+}```
