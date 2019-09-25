@@ -11,6 +11,9 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
+* `has_many :boards`
+* `has_many :pins`
+* `has_many :followers`
 
 ## Boards
 
@@ -24,6 +27,8 @@
 
 * index on user_id
 * author_id references user
+* `has_many :pins`
+* `belongs_to :author`
 
 
 ## Pins
@@ -40,6 +45,8 @@
 * index on author_id, board_id
 * board_id references board
 * author_id references user
+* `belongs_to :author`
+* `belongs_to :board`
 
 ## Follows
 
@@ -53,6 +60,6 @@
 
 * index on follower_id, followee_id
 * follower_id, followee_id references user
-
-
+* `belongs to :follower`
+* `belongs to :followee`
 
