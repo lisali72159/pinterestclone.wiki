@@ -18,17 +18,17 @@
         id: 1,
         authorId: 1,
         name: "Street Fashion"
-      }
+      },
       2: {
         id: 2,
         authorId: 1,
         name: "DIY"
-      }
+      },
       3: {
         id: 3,
         authorId: 1,
         name: "Home Decor"
-      }
+      },
       4: {
         id: 4,
         authorId: 2,
@@ -61,8 +61,8 @@
         authorId: 2,
         boardId: 4,
         title: "Lace wedding dress"
-      },
-    }
+      }
+    },
     follows: {
       1: {
         followerId: 1,
