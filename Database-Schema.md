@@ -41,7 +41,7 @@
 * board_id references board
 * author_id references user
 
-##Follows
+## Follows
 
 | column name | data type | details                        |   |   |
 |-------------|-----------|--------------------------------|---|---|
