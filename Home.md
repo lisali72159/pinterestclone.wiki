@@ -1,8 +1,8 @@
-Welcome to the Kinterest wiki!
+Welcome to the Kimterest wiki!
 
 # MVP List
 
-## Kinterest is a Pinterest clone that enables users to save images or "pins". Pins are saved or "pinned" to a board in the user's collection of boards. Users can have followers and follow other users to view their pins.  
+## Kimterest is a Pinterest clone that enables users to save images or "pins". Pins are saved or "pinned" to a board in the user's collection of boards. Users can have followers and follow other users to view their pins.  
 
 
 ### 1. Hosting on Heroku (10/01/2019)
