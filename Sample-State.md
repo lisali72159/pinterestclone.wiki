@@ -77,4 +77,5 @@
     login: ["Invalid username or password."],
     pinForm: ["Pin must be an image."]
   }
-}```
+}
+```
