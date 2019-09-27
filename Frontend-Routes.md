@@ -13,7 +13,7 @@
 * /users/:userId
   * ProfileComponent
   * BoardIndex
-    *BoardIndexItem
+    * BoardIndexItem
 * /boards/new
   * BoardForm
 * /boards/:boardId
