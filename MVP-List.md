@@ -6,6 +6,7 @@
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (creating a board, pinning & following)
   * Users have a public profile displaying their information (full name, location, description)
+  * Users can edit their public profile information
 
 ### 3. Boards (10/04/2019, 2 days)
 
@@ -25,7 +26,6 @@
   * Logged in users can follow other users
   * Logged in users can follow other users' boards
   * Public profile shows number of followers and following
-
 
 ### 6. Feed (10/10/2019, 1 day)
 
