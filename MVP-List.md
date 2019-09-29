@@ -16,7 +16,7 @@
 
 ### 4. Pins (10/06/2019, 2 days)
 
-  * Logged in users can add pins to a board
+  * Logged in users can add pins to a board via upload or pinning other pins from their feed
   * Logged in users can delete pins from a board
   * Logged in users can edit pins from their own board (name, description)
   * Viewing pins has an option to redirect to a link
